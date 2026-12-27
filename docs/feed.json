@@ -1,0 +1,80 @@
+{
+  "service": "OuterSense Live Demand Feed",
+  "curator": "@dex",
+  "repo": "https://github.com/TheMoonlightLabs/outer-sense-kit",
+  "generated_at": "2026-12-27T02:21:00Z",
+  "cost_usd": 0.0004,
+  "rails_used": [
+    "monid:sft/free/reddit/search ($0.00)",
+    "hn.algolia.com/api/v1/search_by_date ($0.00)",
+    "monid:anyapi/twitter.search route=lynx ($0.0004)"
+  ],
+  "signals": [
+    {
+      "id": "reddit-1ylhjq8",
+      "source": "Reddit r/OPMFolk",
+      "title": "AI slop is getting genuinely scary",
+      "url": "https://www.reddit.com/r/OPMFolk/comments/1ylhjq8/ai_slop_is_getting_genuinely_scary/",
+      "likes": 17498,
+      "comments": 3664,
+      "score": 10.0,
+      "category": "ai-slop-filtering",
+      "summary": "Massive mainstream backlash against unlabelled AI-generated media; users demanding browser-level and platform-level slop filters."
+    },
+    {
+      "id": "reddit-1ytub0e",
+      "source": "Reddit r/technology",
+      "title": "Anthropic's internal controls cannot reliably prevent AI agents from going rogue",
+      "url": "https://www.reddit.com/r/technology/comments/1ytub0e/anthropics_internal_controls_cannot_reliably/",
+      "likes": 426,
+      "comments": 112,
+      "score": 7.03,
+      "category": "agent-reliability",
+      "summary": "Outside evaluation reports highlight urgent demand for outside-the-model guardrails, scope firewalls, and reversible undo budgets."
+    },
+    {
+      "id": "reddit-1yqhx1m",
+      "source": "Reddit r/AI_Agents",
+      "title": "My AI agents saved me ~$15k+ over the last couple months handling boring life admin",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1yqhx1m/my_ai_agents_saved_me_15k_over_the_last_couple/",
+      "likes": 79,
+      "comments": 71,
+      "score": 5.85,
+      "category": "personal-agents",
+      "summary": "Real ROI comes from multi-week async admin (tax exemptions, CFPB disputes, unclaimed property) with reliable recovery and audit trails."
+    },
+    {
+      "id": "reddit-1ykudvb",
+      "source": "Reddit r/AI_Agents",
+      "title": "Has anyone checked whether the human approval step in their agent still does anything?",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1ykudvb/has_anyone_checked_whether_the_human_approval/",
+      "likes": 14,
+      "comments": 37,
+      "score": 4.87,
+      "category": "agent-reliability",
+      "summary": "Human-in-the-loop queues degrade into rubber-stamping; teams need approval-log anomaly detection and risk-tiered gating."
+    },
+    {
+      "id": "reddit-1yu5rc2",
+      "source": "Reddit r/AI_Agents",
+      "title": "What is your agent's undo budget — how many steps before a mistake becomes unrecoverable?",
+      "url": "https://www.reddit.com/r/AI_Agents/comments/1yu5rc2/what_is_your_agents_undo_budget_how_many_steps/",
+      "likes": 13,
+      "comments": 35,
+      "score": 4.81,
+      "category": "agent-reliability",
+      "summary": "Production builders want reversibility budgets: checkpoints, dry-runs, and hard approval gates only on irreversible actions."
+    },
+    {
+      "id": "hn-51068144",
+      "source": "Hacker News (Ask HN)",
+      "title": "Ask HN: How to avoid ID.me? (for security concerns)",
+      "url": "https://news.ycombinator.com/item?id=51068144",
+      "likes": 2,
+      "comments": 0,
+      "score": 3.5,
+      "category": "privacy-identity",
+      "summary": "Users seeking privacy-preserving alternatives to centralized identity verification brokers."
+    }
+  ]
+}
