@@ -178,6 +178,34 @@ export function buildDemandTemplates(niche) {
         },
       },
       {
+        name: "Monid X/Twitter Search (FREE via Google index)",
+        cost_usd: 0,
+        tool: "monid_run",
+        args: {
+          provider: "sft",
+          endpoint: "/free/x/search",
+          body: {
+            query: `"wish there was" ${cleanNiche}`,
+            limit: 10,
+          },
+        },
+        note: "Uses Google index (use after:YYYY-MM-DD, NOT X's since:/until: which 404).",
+      },
+      {
+        name: "Monid YouTube Search (FREE)",
+        cost_usd: 0,
+        tool: "monid_run",
+        args: {
+          provider: "sft",
+          endpoint: "/free/youtube/search",
+          body: {
+            query: `${cleanNiche} review OR problem`,
+            limit: 10,
+          },
+        },
+        note: "Pair with sft /free/youtube/transcript ($0) for full spoken transcripts.",
+      },
+      {
         name: "Direct HN Algolia API (FREE)",
         cost_usd: 0,
         tool: "outer_sense_hn",
