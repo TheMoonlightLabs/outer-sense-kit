@@ -22,13 +22,15 @@ assert.deepEqual(
 );
 console.log("[PASS] Extension registered tools:", registered.map((t) => t.name).join(", "));
 
-// 2. Verify template generator
+// 2. Verify template generator (v0.2.0: 6 rails including $0 X + $0 YouTube)
 const tpl = buildDemandTemplates("pentest");
 assert.equal(tpl.ok, true);
-assert.equal(tpl.rails.length, 4);
+assert.equal(tpl.rails.length, 6);
 assert.equal(tpl.rails[0].cost_usd, 0);
 assert.equal(tpl.rails[1].cost_usd, 0.0004);
-console.log("[PASS] Template generator produced 4 rails for niche='pentest'");
+assert.equal(tpl.rails[3].args.endpoint, "/free/x/search");
+assert.equal(tpl.rails[4].args.endpoint, "/free/youtube/search");
+console.log("[PASS] Template generator produced 6 rails for niche='pentest' (including $0 X & $0 YouTube)");
 
 // 3. Verify HN Algolia parser with deterministic mock fetch
 const mockFetch = async (url) => {
