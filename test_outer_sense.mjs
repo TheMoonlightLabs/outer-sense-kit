@@ -3,7 +3,7 @@ import outerSenseExtension, {
   queryHnAlgolia,
   buildDemandTemplates,
   scoreDemandSignals,
-} from "../extensions/outer_sense.mjs";
+} from "./extensions/outer_sense.mjs";
 
 // 1. Verify extension registers all 3 tools cleanly without conflicts
 const registered = [];
