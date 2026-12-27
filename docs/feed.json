@@ -90,6 +90,28 @@
       "summary": "1,149 views: users want portable, interoperable memory shared across all their AI agents rather than siloed per vendor."
     },
     {
+      "id": "reddit-1yqvabc",
+      "source": "Reddit r/devops",
+      "title": "Safely letting AI coding agents touch Postgres without leaking PII or masking drift",
+      "url": "https://www.reddit.com/r/devops/comments/1yqvabc/how_is_your_team_safely_letting_ai_coding_agents/",
+      "likes": 61,
+      "comments": 131,
+      "score": 6.45,
+      "category": "mcp-security",
+      "summary": "Teams need read-only Postgres MCP proxies with automatic PII masking AND CI migration checks to prevent masking drift when new PII columns are added."
+    },
+    {
+      "id": "reddit-1ycocwk",
+      "source": "Reddit r/mcp",
+      "title": "Stopping Claude Code from burning 30k tokens on MCP tool definitions",
+      "url": "https://www.reddit.com/r/mcp/comments/1ycocwk/how_do_you_stop_claude_code_from_burning_30k/",
+      "likes": 24,
+      "comments": 37,
+      "score": 5.32,
+      "category": "mcp-hygiene",
+      "summary": "6 connected MCP servers consumed ~30k tokens before prompt #1; builders want deferred tool loading, schema pruning, and lightweight Monid-style search/execute proxies."
+    },
+    {
       "id": "hn-51068144",
       "source": "Hacker News (Ask HN)",
       "title": "Ask HN: How to avoid ID.me? (for security concerns)",
