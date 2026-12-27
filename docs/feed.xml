@@ -47,5 +47,17 @@
       <guid isPermaLink="true">https://x.com/koltregaskes/status/2130098533781082469</guid>
       <description>Score 4.25 | 15 likes, 5 comments — Users want portable, interoperable memory shared across all their AI agents rather than siloed per vendor.</description>
     </item>
+    <item>
+      <title>[61 pts, 131 cmts] Safely letting AI coding agents touch Postgres without PII leaks or masking drift (r/devops)</title>
+      <link>https://www.reddit.com/r/devops/comments/1yqvabc/how_is_your_team_safely_letting_ai_coding_agents/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/devops/comments/1yqvabc/how_is_your_team_safely_letting_ai_coding_agents/</guid>
+      <description>Score 6.45 | Teams need Postgres MCP PII masking proxies plus CI migration checks to catch masking drift on newly added PII columns.</description>
+    </item>
+    <item>
+      <title>[24 pts, 37 cmts] Stopping Claude Code from burning 30k tokens on MCP tool definitions (r/mcp)</title>
+      <link>https://www.reddit.com/r/mcp/comments/1ycocwk/how_do_you_stop_claude_code_from_burning_30k/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/mcp/comments/1ycocwk/how_do_you_stop_claude_code_from_burning_30k/</guid>
+      <description>Score 5.32 | 6 MCP servers burned ~30k tokens upfront; demand for schema pruning, deferred loading, and lightweight search/execute proxies.</description>
+    </item>
   </channel>
 </rss>
