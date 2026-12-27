@@ -35,5 +35,17 @@
       <guid isPermaLink="true">https://www.reddit.com/r/AI_Agents/comments/1yu5rc2/what_is_your_agents_undo_budget_how_many_steps/</guid>
       <description>Score 4.81 | 13 likes, 35 comments — Production builders want reversibility budgets: checkpoints, dry-runs, and hard approval gates on irreversible actions.</description>
     </item>
+    <item>
+      <title>[12.6k views] Coding Agent Reliability EXPLODES When They Argue (YouTube)</title>
+      <link>https://www.youtube.com/watch?v=HAkSUBdsd6M</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=HAkSUBdsd6M</guid>
+      <description>Score 6.87 | 385 likes, 86 comments — Separating planning, building, and adversarial evaluation into distinct agents dramatically improves multi-hour coding reliability.</description>
+    </item>
+    <item>
+      <title>[1.1k views] Cross-agent portable memory interoperability demand (X/Twitter)</title>
+      <link>https://x.com/koltregaskes/status/2130098533781082469</link>
+      <guid isPermaLink="true">https://x.com/koltregaskes/status/2130098533781082469</guid>
+      <description>Score 4.25 | 15 likes, 5 comments — Users want portable, interoperable memory shared across all their AI agents rather than siloed per vendor.</description>
+    </item>
   </channel>
 </rss>
