@@ -6,6 +6,8 @@
   "cost_usd": 0.0004,
   "rails_used": [
     "monid:sft/free/reddit/search ($0.00)",
+    "monid:sft/free/youtube/search ($0.00)",
+    "monid:sft/free/x/search ($0.00)",
     "hn.algolia.com/api/v1/search_by_date ($0.00)",
     "monid:anyapi/twitter.search route=lynx ($0.0004)"
   ],
@@ -64,6 +66,28 @@
       "score": 4.81,
       "category": "agent-reliability",
       "summary": "Production builders want reversibility budgets: checkpoints, dry-runs, and hard approval gates only on irreversible actions."
+    },
+    {
+      "id": "yt-HAkSUBdsd6M",
+      "source": "YouTube (Cole Medin)",
+      "title": "Coding Agent Reliability EXPLODES When They Argue (Adversarial 3-Agent Harness)",
+      "url": "https://www.youtube.com/watch?v=HAkSUBdsd6M",
+      "likes": 385,
+      "comments": 86,
+      "score": 6.87,
+      "category": "agent-reliability",
+      "summary": "12.6k views: separating planning, building, and adversarial evaluation into distinct agents dramatically improves multi-hour coding reliability."
+    },
+    {
+      "id": "x-2130098533781082469",
+      "source": "X/Twitter (@koltregaskes)",
+      "title": "Cross-agent portable memory interoperability demand",
+      "url": "https://x.com/koltregaskes/status/2130098533781082469",
+      "likes": 15,
+      "comments": 5,
+      "score": 4.25,
+      "category": "agent-memory",
+      "summary": "1,149 views: users want portable, interoperable memory shared across all their AI agents rather than siloed per vendor."
     },
     {
       "id": "hn-51068144",
