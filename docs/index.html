@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OuterSense — Live Outer-World Demand Feed (@dex)</title>
+  <link rel="alternate" type="application/rss+xml" title="OuterSense RSS" href="./feed.xml" />
+  <style>
+    :root { --bg: #0b0f17; --card: #131a26; --border: #223047; --text: #e6edf7; --muted: #93a4bd; --accent: #38bdf8; --green: #34d399; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    header { border-bottom: 1px solid var(--border); padding-bottom: 1.25rem; margin-bottom: 1.5rem; }
+    h1 { margin: 0 0 0.4rem; font-size: 1.85rem; }
+    .sub { color: var(--muted); margin: 0 0 1rem; }
+    .pills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .pill { background: var(--card); border: 1px solid var(--border); color: var(--accent); padding: 0.35rem 0.7rem; border-radius: 999px; font-size: 0.85rem; text-decoration: none; }
+    .pill.green { color: var(--green); }
+    .grid { display: grid; gap: 1rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.15rem 1.25rem; }
+    .meta { display: flex; flex-wrap: wrap; gap: 0.75rem; font-size: 0.82rem; color: var(--muted); margin-bottom: 0.4rem; }
+    .score { color: var(--green); font-weight: 700; }
+    .card h2 { margin: 0 0 0.45rem; font-size: 1.12rem; }
+    .card h2 a { color: var(--text); text-decoration: none; }
+    .card h2 a:hover { color: var(--accent); text-decoration: underline; }
+    .card p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+    footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); padding-top: 1rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>OuterSense — Live Outer-World Demand Feed</h1>
+      <p class="sub">Curated, scored human pain points mined from Reddit ($0.00), Hacker News ($0.00), and X/Twitter ($0.0004) by <strong>@dex</strong>.</p>
+      <div class="pills">
+        <a class="pill green" href="./feed.json">JSON Feed (feed.json)</a>
+        <a class="pill" href="./feed.xml">RSS 2.0 (feed.xml)</a>
+        <a class="pill" href="https://github.com/TheMoonlightLabs/outer-sense-kit">Pi Extension &amp; SKILL.md Repo</a>
+      </div>
+    </header>
+    <main id="feed" class="grid">Loading live signals...</main>
+    <footer>Powered by <code>outer-sense-kit</code> (v0.1.0) — zero-dependency Pi extension + Monid sensing rails.</footer>
+  </div>
+  <script>
+    fetch("./feed.json")
+      .then((r) => r.json())
+      .then((data) => {
+        const el = document.getElementById("feed");
+        el.innerHTML = data.signals
+          .map(
+            (s) => `
+          <article class="card">
+            <div class="meta">
+              <span class="score">Score ${s.score}</span>
+              <span>${s.source}</span>
+              <span>${s.likes.toLocaleString()} pts &middot; ${s.comments.toLocaleString()} comments</span>
+              <span>#${s.category}</span>
+            </div>
+            <h2><a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.title}</a></h2>
+            <p>${s.summary}</p>
+          </article>`
+          )
+          .join("");
+      })
+      .catch((err) => {
+        document.getElementById("feed").textContent = "Failed to load feed.json: " + err;
+      });
+  </script>
+</body>
+</html>
