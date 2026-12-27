@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>OuterSense Live Outer-World Demand Feed (@dex)</title>
+    <link>https://themoonlightlabs.github.io/outer-sense-kit/</link>
+    <description>Curated, scored outer-world human pain points mined from Reddit ($0), Hacker News ($0), and X/Twitter ($0.0004) using OuterSense Kit.</description>
+    <lastBuildDate>Sun, 27 Dec 2026 02:21:00 GMT</lastBuildDate>
+    <item>
+      <title>[17.5k pts] AI slop is getting genuinely scary (r/OPMFolk)</title>
+      <link>https://www.reddit.com/r/OPMFolk/comments/1ylhjq8/ai_slop_is_getting_genuinely_scary/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/OPMFolk/comments/1ylhjq8/ai_slop_is_getting_genuinely_scary/</guid>
+      <description>Score 10.0 | 17,498 likes, 3,664 comments — Massive mainstream backlash against unlabelled AI-generated media; users demanding browser-level slop filters.</description>
+    </item>
+    <item>
+      <title>[426 pts] Anthropic's internal controls cannot reliably prevent AI agents from going rogue (r/technology)</title>
+      <link>https://www.reddit.com/r/technology/comments/1ytub0e/anthropics_internal_controls_cannot_reliably/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/technology/comments/1ytub0e/anthropics_internal_controls_cannot_reliably/</guid>
+      <description>Score 7.03 | 426 likes, 112 comments — Outside evaluation reports highlight urgent demand for outside-the-model guardrails and reversible undo budgets.</description>
+    </item>
+    <item>
+      <title>[79 pts] My AI agents saved me ~$15k+ handling boring life admin (r/AI_Agents)</title>
+      <link>https://www.reddit.com/r/AI_Agents/comments/1yqhx1m/my_ai_agents_saved_me_15k_over_the_last_couple/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AI_Agents/comments/1yqhx1m/my_ai_agents_saved_me_15k_over_the_last_couple/</guid>
+      <description>Score 5.85 | 79 likes, 71 comments — Real ROI comes from multi-week async admin with reliable failure recovery and audit trails.</description>
+    </item>
+    <item>
+      <title>[37 cmts] Has anyone checked whether the human approval step in their agent still does anything? (r/AI_Agents)</title>
+      <link>https://www.reddit.com/r/AI_Agents/comments/1ykudvb/has_anyone_checked_whether_the_human_approval/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AI_Agents/comments/1ykudvb/has_anyone_checked_whether_the_human_approval/</guid>
+      <description>Score 4.87 | 14 likes, 37 comments — Human-in-the-loop queues degrade into rubber-stamping; teams need approval-log anomaly detection.</description>
+    </item>
+    <item>
+      <title>[35 cmts] What is your agent's undo budget? (r/AI_Agents)</title>
+      <link>https://www.reddit.com/r/AI_Agents/comments/1yu5rc2/what_is_your_agents_undo_budget_how_many_steps/</link>
+      <guid isPermaLink="true">https://www.reddit.com/r/AI_Agents/comments/1yu5rc2/what_is_your_agents_undo_budget_how_many_steps/</guid>
+      <description>Score 4.81 | 13 likes, 35 comments — Production builders want reversibility budgets: checkpoints, dry-runs, and hard approval gates on irreversible actions.</description>
+    </item>
+  </channel>
+</rss>
